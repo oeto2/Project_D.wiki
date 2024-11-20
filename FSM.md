@@ -31,7 +31,7 @@ ChangeState()를 통해 상태를 변경할 수 있음.\
 
 ## 상태 클래스의 구조예시 (EnermyIdleState.cs)
 ![image](https://github.com/user-attachments/assets/2481c3bc-4047-4cc0-9d21-f80c6d987a45)
-![image](https://github.com/user-attachments/assets/7a9bf341-ae95-48aa-b6db-6f3622c8baed)\
+![image](https://github.com/user-attachments/assets/7a9bf341-ae95-48aa-b6db-6f3622c8baed)
 - idleState의 몬스터는 일정시간 대기함. 
 - 몬스터가 정찰 타입일 경우 WanderingState 상태로 변경함.
 - idleState의 몬스터 감지 범위로 플레이어가 들어오면 ChasingState 상태로 변경함
