@@ -1,6 +1,4 @@
-## 몬스터의 FSM 시스템
-
-- 몬스터 FSM 관련 스크립트\
+## 몬스터 FSM 관련 스크립트
 [EnermyStateMachine.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyStateMachine.cs)\
 [EnermyBaseState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyBaseState.cs)\
 [EnermyAttackState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyAttackState.cs)\
