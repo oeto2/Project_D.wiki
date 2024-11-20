@@ -18,7 +18,6 @@
 - 모든 상태들은 IState를 상속받고 있음\
 Enter : 상태 진입 , Exit : 상태 해제, HandleInput : 입력처리, Update : 기능구현
 ![image](https://github.com/user-attachments/assets/01a792e6-4390-4366-8480-b69a57779b58)
-<br/>
 
 -  EnermyStateMachine.cs 에서 Enermy의 state들을 관리함
 ![화면 캡처 2024-11-20 140420](https://github.com/user-attachments/assets/83b8c63b-a5f4-4476-87ae-a2368a164e20)
