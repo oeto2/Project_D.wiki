@@ -28,6 +28,7 @@ Enter : 상태 진입 , Exit : 상태 해제, HandleInput : 입력처리, Update
 ChangeState()를 통해 상태를 변경할 수 있음.\
 ![image](https://github.com/user-attachments/assets/b6aad504-1e69-48a7-a5f7-45b9dc238825)
  <br/>
+
 ## 상태 클래스의 구조예시 (EnermyIdleState.cs)
 ![image](https://github.com/user-attachments/assets/2481c3bc-4047-4cc0-9d21-f80c6d987a45)
 ![image](https://github.com/user-attachments/assets/7a9bf341-ae95-48aa-b6db-6f3622c8baed)\
