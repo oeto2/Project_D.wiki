@@ -4,8 +4,8 @@
 별도의 기능을 구현해서 추후에 유지 보수나 기능 추가를 용이하게 했습니다.
 
 ## FSM 스크립트 (몬스터)
-[IState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/IState.cs)
-[StateMacine.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/StateMachine.cs)
+[IState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/IState.cs)\
+[StateMacine.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/StateMachine.cs)\
 [EnermyStateMachine.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyStateMachine.cs)\
 [EnermyBaseState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyBaseState.cs)\
 [EnermyAttackState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyAttackState.cs)\
