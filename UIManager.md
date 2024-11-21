@@ -6,18 +6,8 @@
 - **싱글톤 패턴**을 적용해서 플레이어의 InputSystem의 Key와 UI의 맵핑을 원할하게 함
 
 - **Stack**을 활용하여, ESC키를 눌러 가장 최근에 열린 팝업부터 닫을 수 있게 구성함
-## FSM 스크립트 (몬스터)
-[IState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/IState.cs)\
-[StateMacine.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/StateMachine.cs)\
-[EnermyStateMachine.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyStateMachine.cs)\
-[EnermyBaseState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyBaseState.cs)\
-[EnermyAttackState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyAttackState.cs)\
-[EnermyChasingState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyChasingState.cs)\
-[EnermyDeadState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyDeadState.cs)\
-[EnermyForceReceiver.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyForceReceiver.cs)\
-[EnermyIdleState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyIdleState.cs)\
-[EnermyStiffState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyStiffState.cs)\
-[EnermyWanderState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyWanderingState.cs)
+## UI 스크립트
+[UIBase](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Base/UIBase.cs)
 
 ## FSM 구조
 - 모든 상태들은 IState를 상속받고 있음\
