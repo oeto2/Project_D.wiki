@@ -17,16 +17,16 @@
 [EnermyWanderState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Enemy/StateMachine/EnemyWanderingState.cs)
 
 ## FSM 구조
-모든 상태들은 IState를 상속받고 있음\
+- 모든 상태들은 IState를 상속받고 있음\
 Enter : 상태 진입 , Exit : 상태 해제, HandleInput : 입력처리, Update : 기능구현\
 ![image](https://github.com/user-attachments/assets/01a792e6-4390-4366-8480-b69a57779b58)
 <br/>
 
-EnermyStateMachine.cs 에서 Enermy의 state들을 관리함
+- EnermyStateMachine.cs 에서 Enermy의 state들을 관리함
 ![화면 캡처 2024-11-20 140420](https://github.com/user-attachments/assets/83b8c63b-a5f4-4476-87ae-a2368a164e20)
  <br/>
 
-EnermyStateMachine.cs는 추상 클래스인 Statemachine 상속 받고 있으며,  
+- EnermyStateMachine.cs는 추상 클래스인 Statemachine 상속 받고 있으며,  
 ChangeState()를 통해 상태를 변경할 수 있음.\
 ![image](https://github.com/user-attachments/assets/b6aad504-1e69-48a7-a5f7-45b9dc238825)
  <br/>
