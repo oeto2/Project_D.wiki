@@ -1,8 +1,8 @@
 ## UI Manager에 적용된 기술
 - 로딩시간을 줄이고, UI의 재사용성을 높이기 위해 Scene에 사용할 UI를 미리 올려놓는 방식이 아닌,
  프리팹으로 만들어 필요한 시점에 UI를 생성하는 **동적 로딩 방식**으로 처리함
+- **싱글톤 패턴**을 적용해서 플레이어의 InputSystem의 Key와 UI의 맵핑을 원할하게 함
 
-- **Stack**을 활용하여, ESC키를 눌러 가장 최근에 열린 팝업부터 닫을 수 있게 구성함
 ## FSM 스크립트 (몬스터)
 [IState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/IState.cs)\
 [StateMacine.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/StateMachine.cs)\
