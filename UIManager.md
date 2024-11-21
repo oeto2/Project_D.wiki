@@ -7,7 +7,14 @@
 
 - **Stack**을 활용하여, ESC키를 눌러 가장 최근에 열린 팝업부터 닫을 수 있게 구성함
 ## UI 스크립트
-[UIBase](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Base/UIBase.cs)
+[UIBase.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Base/UIBase.cs)
+[UIManager.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Managers/UIManager.cs)
+[InventoryPopup.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/UI/Popup/InventoryPopup.cs)
+[EquipmentPopup.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/UI/Popup/EquipmentPopup.cs)
+[OptionPopup.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/UI/Popup/OptionPopup.cs)
+[RewardPopup.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/UI/Popup/RewardPopup.cs)
+[LoadingMainPopup.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/UI/Popup/LoadingMainPopup.cs)
+[LoobyUpPopup.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/UI/Popup/LoobyUpPopup.cs)
 
 ## FSM 구조
 - 모든 상태들은 IState를 상속받고 있음\
