@@ -28,18 +28,14 @@
 
 </br>
 
-
-
 ### **싱글톤 패턴**
 - 싱글톤 패턴을 적용하여, 전역 인스턴스를 통해 UI관련 기능처리를 쉽게 할 수 있도록 함. 
 
 
 ![UI매니저 싱글톤](https://github.com/user-attachments/assets/c2fe06e7-f4f3-41e4-adf3-23ba6f735cd6)\
-(싱글톤패턴 적용, UIManager.cs)
+(UIManager.cs, 싱글톤패턴 적용)
 
 ![인벤토리 팝업](https://github.com/user-attachments/assets/ff2be5a0-acb6-4a1a-9e8e-9af6e6ec3f97)\
-(인벤토리 단축키와 ShowPopup함수를 연결, PlayerBaseState.cs)
-
-
+(PlayerBaseState.cs, 인벤토리 단축키와 ShowPopup함수를 연결)
 
 
