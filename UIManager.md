@@ -23,7 +23,7 @@
 - Resourece.Load를 통해 프리팹으로 되어있는 UI를 생성할 수 있음.
 - 한번 생성했던 UI일 경우 _popups 딕셔너리에서 재사용함.
 
-![image](https://github.com/user-attachments/assets/5ae00a2f-ed2b-4bfa-8f69-f14c36c82767)\
+![UI매니저 Resources](https://github.com/user-attachments/assets/8ed12bc6-d263-408a-99d3-8474f9256ea9)\
 (UIManager.cs)
 
 </br>
