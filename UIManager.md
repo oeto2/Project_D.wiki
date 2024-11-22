@@ -36,6 +36,6 @@
 ([UIManager.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Managers/UIManager.cs), 싱글톤패턴 적용)
 
 ![인벤토리 팝업](https://github.com/user-attachments/assets/ff2be5a0-acb6-4a1a-9e8e-9af6e6ec3f97)\
-(PlayerBaseState.cs, 인벤토리 단축키와 ShowPopup함수를 연결)
+([PlayerBaseState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/PlayerBaseState.cs), 인벤토리 단축키와 ShowPopup함수를 연결)
 
 
