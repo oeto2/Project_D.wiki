@@ -24,7 +24,7 @@
 - 한번 생성했던 UI일 경우 _popups 딕셔너리에서 재사용함.
 
 ![UI매니저 Resources](https://github.com/user-attachments/assets/8ed12bc6-d263-408a-99d3-8474f9256ea9)\
-(UIManager.cs)
+([UIBase.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Base/UIBase.cs))
 
 </br>
 
@@ -33,7 +33,7 @@
 
 
 ![UI매니저 싱글톤](https://github.com/user-attachments/assets/c2fe06e7-f4f3-41e4-adf3-23ba6f735cd6)\
-(UIManager.cs, 싱글톤패턴 적용)
+([UIBase.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Base/UIBase.cs), 싱글톤패턴 적용)
 
 ![인벤토리 팝업](https://github.com/user-attachments/assets/ff2be5a0-acb6-4a1a-9e8e-9af6e6ec3f97)\
 (PlayerBaseState.cs, 인벤토리 단축키와 ShowPopup함수를 연결)
