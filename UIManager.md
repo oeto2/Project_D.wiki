@@ -26,8 +26,7 @@
 ![image](https://github.com/user-attachments/assets/5ae00a2f-ed2b-4bfa-8f69-f14c36c82767)\
 (UIManager.cs)
 
-
-
+</br>
 
 ### **싱글톤 패턴**
 - 싱글톤 패턴을 적용하여, 전역 인스턴스를 통해 UI관련 기능처리를 쉽게 할 수 있도록 함. 
@@ -38,7 +37,6 @@
 
 ![인벤토리 팝업](https://github.com/user-attachments/assets/ff2be5a0-acb6-4a1a-9e8e-9af6e6ec3f97)\
 (인벤토리 단축키와 ShowPopup함수를 연결, PlayerBaseState.cs)
-
 
 
 
