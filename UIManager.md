@@ -34,7 +34,6 @@
 
 ![UI매니저 싱글톤](https://github.com/user-attachments/assets/c2fe06e7-f4f3-41e4-adf3-23ba6f735cd6)\
 [UIManager.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Managers/UIManager.cs)
-
 <br>
 
 
