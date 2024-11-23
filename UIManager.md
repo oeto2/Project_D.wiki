@@ -36,6 +36,9 @@
 [UIManager.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Managers/UIManager.cs)
 </br></br>
 
+
+
+
 - 인벤토리 단축키와 ShowPopup함수를 연결한 예시
 
 
