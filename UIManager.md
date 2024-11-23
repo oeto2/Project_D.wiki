@@ -26,7 +26,7 @@
 ![UI매니저 Resources](https://github.com/user-attachments/assets/8ed12bc6-d263-408a-99d3-8474f9256ea9)\
 [UIManager.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Managers/UIManager.cs)
 
-</br>
+<br>
 
 ### **싱글톤 패턴**
 - 싱글톤 패턴을 적용하여, 전역 인스턴스를 통해 UI관련 기능처리를 쉽게 할 수 있도록 함. 
@@ -35,7 +35,7 @@
 ![UI매니저 싱글톤](https://github.com/user-attachments/assets/c2fe06e7-f4f3-41e4-adf3-23ba6f735cd6)\
 [UIManager.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/Managers/UIManager.cs)
 
-</br>
+<br>
 
 
 - 인벤토리 단축키와 ShowPopup함수를 연결한 예시
