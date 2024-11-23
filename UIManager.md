@@ -42,3 +42,18 @@
 
 ![인벤토리 팝업](https://github.com/user-attachments/assets/ff2be5a0-acb6-4a1a-9e8e-9af6e6ec3f97)\
 [PlayerBaseState.cs](https://github.com/oeto2/Project_D/blob/main/Assets/Scripts/PlayerStateMachine/PlayerBaseState.cs)
+
+
+### **Stack을 활용한 팝업 관리**
+- Stack을 활용하여, 팝업 종료시 가장 최근에 켜진 팝업부터 닫히게 구현함.
+
+![UI매니저 Stack](https://github.com/user-attachments/assets/f136a470-884a-4c21-aafd-ee49e3d64120)\
+![팝업체크](https://github.com/user-attachments/assets/4e61e6d7-4d3c-47c0-adfe-01d9b27c2d8c)
+![Stack Push, PoP](https://github.com/user-attachments/assets/97fc2d10-2872-41c3-8ff2-cb560c9b0227)
+
+
+
+
+
+
+
